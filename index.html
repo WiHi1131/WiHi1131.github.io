@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>William Hinkley — Software Engineer &amp; Data Scientist</title>
+  <meta name="description" content="William Hinkley builds production software and data systems — from drone flight-path planning over Colorado farmland to billion-row ML pipelines. From ecosystems to distributed systems." />
+  <meta property="og:title" content="William Hinkley — Software Engineer & Data Scientist" />
+  <meta property="og:description" content="From ecosystems to distributed systems. Try the interactive drone Flight Lab — draw a field, watch a real swath-routing algorithm fly it." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='80'>🛩️</text></svg>" />
+</head>
+<body>
+
+<nav id="navbar">
+  <a class="nav-brand" href="#top">W<span class="accent">H</span></a>
+  <button id="nav-toggle" aria-label="Toggle menu">☰</button>
+  <div class="nav-links" id="nav-links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#flightlab" class="nav-flightlab">✈ Flight Lab</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#strata">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-inner">
+    <p class="hero-kicker mono">// systems thinker — ecosystems → distributed systems</p>
+    <h1>William Hinkley</h1>
+    <h2 class="hero-roles">
+      <span id="role-rotator">Software Engineer</span><span class="cursor">▌</span>
+    </h2>
+    <p class="hero-blurb">
+      I build production software and data systems — from <strong>drone flight-path
+      planning over Colorado farmland</strong> to <strong>billion-row ML pipelines</strong>.
+      I started out studying living systems; now I engineer digital ones.
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#flightlab">🛩️ Fly a drone over my work</a>
+      <a class="btn btn-ghost" href="William_Hinkley_Resume.pdf" download>Download Résumé</a>
+    </div>
+    <div class="hero-links mono">
+      <a href="https://github.com/WiHi1131" target="_blank" rel="noopener">github.com/WiHi1131</a>
+      <span>·</span>
+      <a href="https://linkedin.com/in/williamhinkley2" target="_blank" rel="noopener">linkedin.com/in/williamhinkley2</a>
+      <span>·</span>
+      <a href="mailto:wihi1131@colorado.edu">wihi1131@colorado.edu</a>
+    </div>
+  </div>
+  <div class="scroll-hint mono">scroll ↓</div>
+</header>
+
+<main>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <h2 class="section-title"><span class="mono accent section-num">01.</span> The unusual route here</h2>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>
+        Most engineers start with computers. I started with <strong>ecosystems</strong> —
+        a degree in Ecology &amp; Evolutionary Biology with a minor in Geological Sciences.
+        Studying how species, climate, and terrain interact taught me to think in
+        <em>systems</em>: feedback loops, constraints, emergent behavior.
+      </p>
+      <p>
+        It turns out that's exactly how you should think about software. I retrained in
+        Applied Computer Science, then went deeper with an M.S. in Data Science at
+        CU Boulder (completed May 2026) — and the systems instinct carried over
+        directly: multi-tenant SaaS architecture, event-driven pipelines, ML models
+        trained on billions of rows.
+      </p>
+      <p>
+        Today I'm the engineer who built <strong>~95% of a production SaaS platform</strong>
+        for a $5M ag-services startup — quote engines that model drone spray physics,
+        flight-path geometry, Stripe multi-party payments, row-level-security tenant
+        isolation, and a 600+ test suite. Fields, flight paths, and farmers:
+        my biology degree finally met my codebase.
+      </p>
+    </div>
+    <div class="about-facts">
+      <div class="fact-card"><span class="fact-num" data-count="95">0</span><span class="fact-unit">%</span><p>of a production multi-tenant SaaS platform built independently</p></div>
+      <div class="fact-card"><span class="fact-num" data-count="2">0</span><span class="fact-unit">B</span><p>rows processed re-training Marriott's credit-card acquisition model</p></div>
+      <div class="fact-card"><span class="fact-num" data-count="600">0</span><span class="fact-unit">+</span><p>tests backing recurring security reviews I led</p></div>
+      <div class="fact-card"><span class="fact-num" data-count="3">0</span><span class="fact-unit">°</span><p>degrees spanning biology, geology, CS &amp; data science</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section">
+  <h2 class="section-title"><span class="mono accent section-num">02.</span> Experience</h2>
+  <div class="timeline">
+
+    <article class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-card">
+        <header>
+          <h3>Software Engineer — Cloud Cowboy Inc.</h3>
+          <span class="tl-date mono">May 2025 – Present</span>
+        </header>
+        <ul>
+          <li>Independently built <strong>~95% of a multi-tenant SaaS platform</strong> (Next.js 15, React 19, TypeScript, Supabase/PostgreSQL) for a $5M-valued ag-services startup, architected to serve 200+ users across drone-application companies and their farmer customers.</li>
+          <li>Designed an <strong>operational-time quote engine</strong> modeling drone spray throughput, tank refills, and HQ-to-field travel routing (Google Routes API with haversine fallback), integrated with Stripe Connect for multi-party payments.</li>
+          <li>Built an interactive <strong>MapLibre flight-plan visualizer</strong> with boundary-adaptive boustrophedon swath geometry and per-field GeoJSON/KML export for drone mission-planning software. <a class="inline-link" href="#flightlab">Try a mini version below ↓</a></li>
+          <li>Engineered tenant isolation via PostgreSQL <strong>row-level security</strong> and JWT-based access control, authored 40+ schema migrations, and led recurring security reviews backed by a 600+ test suite.</li>
+        </ul>
+        <div class="chip-row">
+          <span class="chip">Next.js 15</span><span class="chip">React 19</span><span class="chip">TypeScript</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">Stripe Connect</span><span class="chip">MapLibre</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-card">
+        <header>
+          <h3>Advanced Data Science Intern — Marriott International</h3>
+          <span class="tl-date mono">Jun 2025 – Aug 2025 · Bethesda, MD</span>
+        </header>
+        <ul>
+          <li>Engineered <strong>400+ features</strong> and processed <strong>1–2 billion-row datasets</strong> to re-train a credit-card acquisition ML classifier.</li>
+          <li>Modernized the ETL pipeline of click/customer data from Snowflake through AWS SageMaker via PySpark.</li>
+          <li>Assisted in redeployment of the production model into SageMaker, collaborating daily with the Advanced Data Science team.</li>
+          <li>Delivered presentations translating technical approaches and Bonvoy marketing ideas to executive, non-technical audiences.</li>
+        </ul>
+        <div class="chip-row">
+          <span class="chip">PySpark</span><span class="chip">AWS SageMaker</span><span class="chip">Snowflake</span><span class="chip">Feature Engineering</span><span class="chip">ML at Scale</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tl-item">
+      <div class="tl-marker"></div>
+      <div class="tl-card">
+        <header>
+          <h3>Chair — Data Science Student Association, CU Boulder</h3>
+          <span class="tl-date mono">Oct 2024 – Sep 2025</span>
+        </header>
+        <ul>
+          <li>Planned and led community events — hackathons, social dinners — for the Master's program cohort, managing events for <strong>150+ attendees</strong>.</li>
+        </ul>
+        <div class="chip-row">
+          <span class="chip">Leadership</span><span class="chip">Community Building</span><span class="chip">🦅 Eagle Scout (2014)</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ FLIGHT LAB ============ -->
+<section id="flightlab" class="section flightlab-section">
+  <h2 class="section-title"><span class="mono accent section-num">03.</span> Flight Lab <span class="title-badge mono">interactive</span></h2>
+  <p class="flightlab-intro">
+    At Cloud Cowboy I built the flight-plan engine that turns a farmer's field boundary into a
+    drone spray route. This is a <strong>live miniature of that algorithm</strong> — boundary-adaptive
+    <em>boustrophedon</em> ("as the ox plows") swath routing, running in your browser.
+    <strong>Click the field to drop boundary points</strong> (3+), then plan the flight — or load a demo field.
+  </p>
+  <div class="flightlab-frame">
+    <div class="fl-toolbar">
+      <button class="btn btn-small btn-primary" id="fl-plan">▶ Plan flight</button>
+      <button class="btn btn-small btn-ghost" id="fl-demo">Load demo field</button>
+      <button class="btn btn-small btn-ghost" id="fl-reset">Reset</button>
+      <label class="fl-slider mono">swath width
+        <input type="range" id="fl-spacing" min="18" max="56" value="30" />
+      </label>
+    </div>
+    <div class="fl-canvas-wrap">
+      <canvas id="fl-canvas"></canvas>
+      <div class="fl-hint mono" id="fl-hint">click to drop boundary points</div>
+    </div>
+    <div class="fl-stats mono" id="fl-stats">
+      <span>area <b id="st-area">—</b></span>
+      <span>passes <b id="st-passes">—</b></span>
+      <span>route <b id="st-dist">—</b></span>
+      <span>est. spray time <b id="st-time">—</b></span>
+      <span>coverage <b id="st-cov">0%</b></span>
+    </div>
+  </div>
+  <p class="flightlab-foot mono">
+    // the production version does this on real geodesic coordinates with GeoJSON/KML export,
+    tank-refill scheduling &amp; Stripe-billed quotes
+  </p>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section">
+  <h2 class="section-title"><span class="mono accent section-num">04.</span> Projects</h2>
+  <div class="proj-grid">
+
+    <article class="proj-card">
+      <div class="proj-top mono"><span>📊 grpc · python · postgres</span><span class="proj-date">Spring 2026</span></div>
+      <h3>Business Registration Flow Analytics</h3>
+      <p class="proj-sub">Capstone · CU Boulder × ASANTe</p>
+      <ul>
+        <li>Full-stack gRPC analytics microservice in Python capturing user behavior</li>
+        <li>Multi-table PostgreSQL analytics schema with UUIDv7 keys</li>
+        <li>Extended a production SQLAlchemy/Protocol Buffers backend; built Windows-compatible tooling for a cross-platform Python/gRPC/React codebase</li>
+      </ul>
+    </article>
+
+    <article class="proj-card">
+      <div class="proj-top mono"><span>☁️ gcp · fastapi · pub/sub</span><span class="proj-date">Fall 2025</span></div>
+      <h3>DocuScan — Distributed Cloud OCR</h3>
+      <p class="proj-sub">Event-driven microservices on Google Cloud</p>
+      <ul>
+        <li>Production OCR system on Cloud Run + Pub/Sub with async Tesseract pipeline and Cloud Storage</li>
+        <li>PostgreSQL full-text search, Redis caching, real-time job tracking</li>
+        <li>Auto-scaling architecture load-tested: 50 concurrent users, ~900 requests, stable</li>
+      </ul>
+    </article>
+
+    <article class="proj-card">
+      <div class="proj-top mono"><span>🧠 ml · clustering · nn</span><span class="proj-date">Fall 2024</span></div>
+      <h3>Startup Success Prediction</h3>
+      <p class="proj-sub">Data Mining · CU Boulder</p>
+      <ul>
+        <li>Aggregated funding records + sentiment scores to train 9 ML models</li>
+        <li>K-Means (K=3) isolated a high-funding cluster; neural-net classifier hit <strong>98.73% test accuracy</strong> predicting membership</li>
+        <li>Feature-importance analysis surfaced founding year &amp; low sentiment as key predictors</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section">
+  <h2 class="section-title"><span class="mono accent section-num">05.</span> Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-group">
+      <h3 class="mono">languages</h3>
+      <div class="chip-row">
+        <span class="chip chip-lg">Python</span><span class="chip chip-lg">TypeScript</span><span class="chip chip-lg">SQL</span><span class="chip chip-lg">R</span><span class="chip chip-lg">Java</span><span class="chip chip-lg">C++</span><span class="chip chip-lg">Scala</span><span class="chip chip-lg">JavaScript</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3 class="mono">tools &amp; platforms</h3>
+      <div class="chip-row">
+        <span class="chip chip-lg">Next.js</span><span class="chip chip-lg">React</span><span class="chip chip-lg">Node.js</span><span class="chip chip-lg">Supabase</span><span class="chip chip-lg">PostgreSQL</span><span class="chip chip-lg">Stripe</span><span class="chip chip-lg">MapLibre</span><span class="chip chip-lg">Tailwind</span><span class="chip chip-lg">PySpark</span><span class="chip chip-lg">AWS · SageMaker / EMR / S3</span><span class="chip chip-lg">GCP · Cloud Run / Pub/Sub / Cloud SQL / Redis</span><span class="chip chip-lg">Snowflake</span><span class="chip chip-lg">Docker</span><span class="chip chip-lg">FastAPI</span><span class="chip chip-lg">Vitest</span><span class="chip chip-lg">Bash / PowerShell</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3 class="mono">architectures &amp; methods</h3>
+      <div class="chip-row">
+        <span class="chip chip-lg">Multi-Tenant SaaS</span><span class="chip chip-lg">Row-Level Security</span><span class="chip chip-lg">Microservices</span><span class="chip chip-lg">Event-Driven Systems</span><span class="chip chip-lg">REST &amp; Server Actions</span><span class="chip chip-lg">ETL Pipelines</span><span class="chip chip-lg">Database Design</span><span class="chip chip-lg">Agile / Scrum</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION (STRATA) ============ -->
+<section id="strata" class="section">
+  <h2 class="section-title"><span class="mono accent section-num">06.</span> Education — a core sample</h2>
+  <p class="strata-intro">I minored in Geological Sciences, so here's my education the way a geologist would log it: newest layer on top.</p>
+  <div class="strata-stack">
+    <div class="stratum s-top">
+      <div class="stratum-depth mono">2026</div>
+      <div class="stratum-body">
+        <h3>M.S. Data Science <span class="stratum-tag mono">topsoil — freshly deposited</span></h3>
+        <p>University of Colorado Boulder · May 2026</p>
+      </div>
+    </div>
+    <div class="stratum s-mid">
+      <div class="stratum-depth mono">2023</div>
+      <div class="stratum-body">
+        <h3>B.S. Applied Computer Science <span class="stratum-tag mono">the metamorphic layer</span></h3>
+        <p>University of Colorado Boulder · December 2023</p>
+      </div>
+    </div>
+    <div class="stratum s-deep">
+      <div class="stratum-depth mono">2020</div>
+      <div class="stratum-body">
+        <h3>B.A. Ecology &amp; Evolutionary Biology <span class="stratum-tag mono">bedrock — minor in geological sciences</span></h3>
+        <p>University of Colorado Boulder · May 2020</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section contact-section">
+  <h2 class="section-title"><span class="mono accent section-num">07.</span> Get in touch</h2>
+  <p class="contact-blurb">
+    Fresh off my <strong>M.S. in Data Science</strong> at CU Boulder and currently
+    building at <strong>Cloud Cowboy</strong>. I'm always glad to connect — about
+    systems, data, or opportunities that are the right fit. If you want someone who
+    can take a product from empty repo to paying customers, let's talk.
+  </p>
+  <div class="hero-cta">
+    <a class="btn btn-primary" href="mailto:wihi1131@colorado.edu">✉ wihi1131@colorado.edu</a>
+    <a class="btn btn-ghost" href="https://linkedin.com/in/williamhinkley2" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn btn-ghost" href="https://github.com/WiHi1131" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn btn-ghost" href="William_Hinkley_Resume.pdf" download>Résumé (PDF)</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer mono">
+  <p>© <span id="year"></span> William Hinkley · hand-built, no framework — and yes, the Flight Lab runs a real boustrophedon algorithm.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
